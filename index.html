@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калипсо Бьюти Бюро — Салон красоты полного цикла в Смоленске</title>
+  <meta name="description" content="Салон красоты «Калипсо Бьюти Бюро» в Смоленске на ул. Петра Алексеева, 22/72. Сложное окрашивание AirTouch и балаяж, стрижки, кератин, маникюр, педикюр, брови и макияж. Рейтинг 5.0 на Яндекс Картах, онлайн-запись через DIKIDI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mercury Navigation -->
+  <header class="site-nav" id="siteNav">
+    <a href="#top" class="nav-brand" aria-label="Калипсо Бьюти Бюро — На главную">
+      <svg class="nav-mark" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4" opacity="0.9"/>
+        <path d="M18.5 9.5C17.2 8.2 15.6 7.5 13.8 7.5C10.2 7.5 7.5 10.3 7.5 14C7.5 17.7 10.2 20.5 13.8 20.5C15.6 20.5 17.2 19.8 18.5 18.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="19.5" cy="14" r="2" fill="currentColor"/>
+      </svg>
+      <span>КАЛИПСО</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="#services" class="nav-link">Услуги</a>
+      <a href="#works" class="nav-link">Работы</a>
+      <a href="#pricing" class="nav-link">Прайс</a>
+      <a href="#faq" class="nav-link">Вопросы</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="tel:+79043620225" class="nav-phone">+7 (904) 362-02-25</a>
+      <button type="button" class="btn btn--primary" data-open-booking>Записаться</button>
+      <button type="button" class="nav-burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-list" aria-label="Мобильное меню">
+      <a href="#services" class="mobile-menu-link">Услуги</a>
+      <a href="#works" class="mobile-menu-link">Работы</a>
+      <a href="#pricing" class="mobile-menu-link">Прайс</a>
+      <a href="#faq" class="mobile-menu-link">Вопросы</a>
+    </nav>
+    <div class="mobile-menu-meta">
+      <span>Смоленск, ул. Петра Алексеева, 22/72</span>
+      <span>Пн–Сб 10:00–20:00 · Вс 10:00–18:00</span>
+      <a href="tel:+79043620225">+7 (904) 362-02-25</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Section 1: Atmospheric Opening (Dark #171721) -->
+    <section class="hero" data-nav-theme="dark" aria-label="Главный экран">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero-calipso.jpg" alt="" class="hero-img" fetchpriority="high">
+        <div class="hero-veil"></div>
+      </div>
+
+      <div class="narrative hero-content">
+        <div class="centered-copy">
+          <h1 class="t-display split-heading">Волосы, ногти и образ целиком — в одном салоне</h1>
+          <p class="t-lead hero-lead">Сложное окрашивание AirTouch и балаяж, стрижки, кератин, маникюр, педикюр и макияж в «Калипсо Бьюти Бюро» на Киселёвке.</p>
+
+          <div class="hero-actions">
+            <form class="hero-capsule" id="heroQuickForm">
+              <label for="heroQuickInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">Нужная услуга или мастер</label>
+              <input type="text" id="heroQuickInput" class="hero-capsule-input" placeholder="Услуга (AirTouch, маникюр...)">
+              <button type="submit" class="btn btn--primary">Записаться</button>
+            </form>
+            <a href="#pricing" class="btn btn--glass">Смотреть прайс</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="hero-disclosure">
+          <span><strong>ул. Петра Алексеева, 22/72</strong> · Смоленск</span>
+          <span>Рейтинг <strong>5.0</strong> (151 отзыв на Яндекс Картах)</span>
+          <span>Онлайн-запись <strong>24/7 в DIKIDI</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Immersive Tabbed Service Explorer (Dark #171721) -->
+    <section class="section-dark" id="services" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="showcase-split">
+          <div class="reveal">
+            <h2 class="t-compact tab-heading split-heading">Все бьюти-процедуры в одном месте. Без лишних поездок.</h2>
+
+            <div class="mercury-tabs" role="tablist" aria-label="Направления салона">
+              <button type="button" class="mercury-tab is-active" role="tab" aria-selected="true" data-tab="hair">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Окрашивание и стрижки</span>
+                <span class="mercury-tab-desc">AirTouch, балаяж, выход из чёрного, женские и мужские стрижки, горячие ножницы. Работают мастера Юлия Лисовская, Ольга Щеглова и колорист Кристина (опыт 12+ лет).</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="nails">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Маникюр и педикюр</span>
+                <span class="mercury-tab-desc">Комбинированный и мужской маникюр, стойкое покрытие гель-лак, френч, наращивание и полный педикюр с обработкой стоп от мастера Юлии Захаренковой.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="care">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Кератин, ботокс и СПА для волос</span>
+                <span class="mercury-tab-desc">Кератиновое выпрямление, холодный ботокс, витаминный пилинг кожи головы и восстанавливающие СПА-процедуры для блеска и гладкости.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="makeup">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Брови, визаж и перманент</span>
+                <span class="mercury-tab-desc">Оформление и окрашивание бровей, вечерний и свадебный макияж, праздничные локоны и перманентный макияж глаз.</span>
+              </button>
+            </div>
+
+            <button type="button" class="tab-action-link" data-open-booking>
+              Выбрать мастера и время в DIKIDI <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="program-panel reveal" id="programPanel" aria-live="polite">
+            <div class="panel-nav">
+              <span class="panel-nav-item is-active" id="panelTabLabel">Окрашивание и стрижки</span>
+              <span class="panel-nav-item">DIKIDI 5.0</span>
+              <span class="panel-nav-item">Киселёвка</span>
+            </div>
+
+            <div class="panel-kpis">
+              <div>
+                <div class="panel-kpi-label" id="panelKpi1Label">Стоимость от</div>
+                <div class="panel-kpi-value" id="panelKpi1Val">750 ₽</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi2Label">Длительность</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi2Val">40–180 мин</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi3Label">Запись</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi3Val">Онлайн 24/7</div>
+              </div>
+            </div>
+
+            <div class="panel-list-head">
+              <span>Услуга</span>
+              <span>Стоимость</span>
+            </div>
+
+            <div class="panel-rows" id="panelRows">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Studio Proof Highlights & Wide Editorial Testimonial (Dark #171721) -->
+    <section class="section-dark section-dark--tight" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="highlights-strip reveal">
+          <span>Работаем с 2015 года</span>
+          <span>5.0 на Яндекс Картах (151 отзыв)</span>
+          <span>5.0 на DIKIDI</span>
+          <span>101 услуга в прайсе</span>
+          <span>Удобная онлайн-запись</span>
+        </div>
+
+        <article class="portrait-testimonial reveal">
+          <img src="assets/salon-reception.jpg" alt="Интерьер салона красоты Калипсо Бьюти Бюро в Смоленске" class="portrait-testimonial-img" loading="lazy">
+          <div class="portrait-testimonial-veil" aria-hidden="true"></div>
+          <div class="portrait-testimonial-body">
+            <span class="portrait-tag">Отзыв в DIKIDI · Декабрь 2026</span>
+            <div>
+              <p class="portrait-quote">«Благодарность мастеру Юлии за сервис полного сопровождения от самого начала до конца. Когда я села в кресло, Юлия прочувствовала мои пожелания с полуслова — восхищена её уверенными движениями, чуткостью и результатом!»</p>
+              <div class="portrait-author">Никитенкова Анастасия</div>
+              <div class="portrait-role">Клиентка «Калипсо Бьюти Бюро» · оценка 5.0</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Pale Lavender Editorial Chapter — Ruled 2-Col Works Grid -->
+    <section class="section-light" id="works" data-nav-theme="light">
+      <div class="narrative">
+        <div class="ruled-header reveal">
+          <h2 class="t-chapter split-heading">Живые работы наших мастеров. Без фильтров и стоковых фото.</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/airtouch-blonde.jpg" alt="Сложное окрашивание блонд AirTouch в Калипсо Бьюти Бюро" loading="lazy">
+              <span class="stage-pill">AirTouch · от 8 000 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Сложное окрашивание AirTouch и балаяж</h3>
+            <p class="t-body capability-copy">Плавные переходы цвета, сохраняющие качество волос. Колорист Кристина (опыт 12+ лет) работает с защитной системой Эплекс.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/curls-styling.jpg" alt="Укладка локоны и окрашивание блонд в Калипсо Бьюти Бюро" loading="lazy">
+              <span class="stage-pill">Локоны · от 850 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Стрижки, укладки и праздничные образы</h3>
+            <p class="t-body capability-copy">Женские стрижки от 900 ₽, стойкие локоны, вечерний и свадебный макияж — можно собрать весь образ за один визит.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/manicure-rose.jpg" alt="Пудрово-розовый маникюр и наращивание ногтей в Калипсо Бьюти Бюро" loading="lazy">
+              <span class="stage-pill">Гель-лак · от 1 500 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Аккуратный маникюр и наращивание</h3>
+            <p class="t-body capability-copy">Чистая обработка кутикулы, ровная архитектура ногтя и стойкое покрытие без сколов у мастера Юлии Захаренковой.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/manicure-white.jpg" alt="Белый маникюр с синим акцентным дизайном" loading="lazy">
+              <span class="stage-pill">Снятие + покрытие · 1 700 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Дизайн, френч и полный педикюр</h3>
+            <p class="t-body capability-copy">От классического нюда и френча до сезонных акцентов. Полный педикюр с обработкой пяток и покрытием — 2 500 ₽.</p>
+          </article>
+        </div>
+
+        <!-- Section 5A: Alternating 496x620 Portrait — Cosmetology & Full-Cycle Comfort -->
+        <div class="alternating-block">
+          <div class="portrait-stage reveal">
+            <img src="assets/cosmetology-room.jpg" alt="Кабинет косметологии и ухода в Калипсо Бьюти Бюро" loading="lazy">
+          </div>
+
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Уютные кабинеты, в которых можно выдохнуть</h3>
+            <p class="t-body">В «Калипсо Бьюти Бюро» мы продумали пространство так, чтобы каждый мастер работал спокойно и без суеты: отдельный парикмахерский зал, зона маникюра и педикюра, а также кабинет эстетики и визажа.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Удобное расположение на Киселёвке — ул. Петра Алексеева, 22/72</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Постоянная команда мастеров с рейтингом 5.0 на DIKIDI</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Стрижём и красим всю семью: есть женский и мужской прайс</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--primary" data-open-booking>Записаться онлайн</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5B: Alternating 496x620 — Mercury Luminous Conceptual Object (Team & Ecosystem) -->
+        <div class="alternating-block">
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Четыре сильных мастера — все с оценкой 5.0</h3>
+            <p class="t-body">Не нужно искать отдельного колориста, бровиста и мастера маникюра по разным концам города. Выберите нужного специалиста прямо в онлайн-расписании DIKIDI за минуту.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Юлия Лисовская — руководитель, парикмахер-визажист</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Кристина — колорист (опыт 12+ лет, 4 100+ клиентов)</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Юлия Захаренкова — мастер маникюра и педикюра</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Ольга Щеглова — мастер-парикмахер</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <a href="https://dikidi.ru/1891700" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-light">Открыть расписание DIKIDI →</a>
+            </div>
+          </div>
+
+          <div class="luminous-stage reveal" aria-label="Экосистема услуг Калипсо Бьюти Бюро">
+            <svg class="luminous-svg" viewBox="0 0 496 620" fill="none" aria-hidden="true">
+              <defs>
+                <radialGradient id="calipsoGlow" cx="50%" cy="46%" r="48%">
+                  <stop offset="0%" stop-color="#a5b4ff" stop-opacity="0.22"/>
+                  <stop offset="55%" stop-color="#5266eb" stop-opacity="0.1"/>
+                  <stop offset="100%" stop-color="#171721" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="calipsoHalo" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="12"/>
+                </filter>
+              </defs>
+              <rect width="496" height="620" fill="url(#calipsoGlow)"/>
+              <g filter="url(#calipsoHalo)" opacity="0.55">
+                <ellipse cx="248" cy="285" rx="145" ry="175" stroke="#c3d2ff" stroke-width="2" transform="rotate(-22 248 285)"/>
+                <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-width="1.5" transform="rotate(28 248 285)"/>
+              </g>
+              <ellipse cx="248" cy="285" rx="145" ry="175" stroke="#ededf3" stroke-opacity="0.24" stroke-width="1" transform="rotate(-22 248 285)"/>
+              <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-opacity="0.32" stroke-width="1" transform="rotate(28 248 285)"/>
+              <ellipse cx="248" cy="285" rx="76" ry="118" stroke="#ededf3" stroke-opacity="0.2" stroke-width="1" transform="rotate(6 248 285)"/>
+              <circle cx="248" cy="285" r="44" stroke="#ededf3" stroke-opacity="0.28" stroke-width="1"/>
+              <circle cx="144" cy="212" r="4" fill="#ededf3"/>
+              <circle cx="352" cy="236" r="5" fill="#9fb0ff"/>
+              <circle cx="248" cy="285" r="6" fill="#ededf3"/>
+            </svg>
+
+            <div class="luminous-top">
+              <span>Калипсо Бьюти Бюро</span>
+              <span>101 услуга · DIKIDI 5.0</span>
+            </div>
+
+            <div class="luminous-pills">
+              <span class="luminous-chip">01 · Окрашивание AirTouch, балаяж и стрижки</span>
+              <span class="luminous-chip">02 · Маникюр, педикюр и уход за ногтями</span>
+              <span class="luminous-chip">03 · Брови, макияж и восстановление волос</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 6: Centered Customer Quote Pause (no card chrome) -->
+        <div class="quote-pause reveal">
+          <blockquote class="t-quote">«Приятная атмосфера. Хожу много лет: стрижусь, крашусь, делаю кератин. Всё быстро и профессионально делают. Очень нравится салон».</blockquote>
+          <div class="quote-pause-author">Оксана Заломаева</div>
+          <div class="quote-pause-role">Постоянная клиентка · отзыв на Zoon, ноябрь 2026</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Unified White Pricing Comparison Panel (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="pricing" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy pricing-intro reveal">
+          <h2 class="t-heading-lg split-heading">Актуальный прайс-лист из DIKIDI</h2>
+          <p class="t-body">Нажмите на любую услугу, чтобы выбрать мастера и сразу перейти к свободным окошкам.</p>
+        </div>
+
+        <div class="pricing-shell reveal">
+          <div class="pricing-controls">
+            <div class="pricing-filter-pills" role="tablist" aria-label="Категории прайса">
+              <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">Все услуги</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="hair">Волосы</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="nails">Ногти</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="care">Кератин и уход</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="makeup">Брови и макияж</button>
+            </div>
+            <span class="pricing-note">Полный каталог (101 услуга) доступен в DIKIDI</span>
+          </div>
+
+          <!-- Top 3 Highlighted Signature Offers -->
+          <div class="pricing-trio">
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name plan-name--accent">Сложное окрашивание</h3>
+                <div class="t-quote plan-price">от 4 000 ₽</div>
+                <p class="plan-desc">Мелирование, балаяж, омбре и AirTouch с защитой структуры волос системой Эплекс.</p>
+                <ul class="plan-features">
+                  <li>• Балаяж / мелирование — 4 000–8 000 ₽</li>
+                  <li>• AirTouch — 8 000–12 000 ₽</li>
+                  <li>• В один тон — 2 200–4 000 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--primary btn--full" data-open-booking data-service="Сложное окрашивание (балаяж / мелирование)">Записаться на окрашивание</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Маникюр и педикюр</h3>
+                <div class="t-quote plan-price">от 750 ₽</div>
+                <p class="plan-desc">Стойкое покрытие гель-лак, комбинированный маникюр, френч и полный педикюр.</p>
+                <ul class="plan-features">
+                  <li>• Маникюр с гель-лаком — 1 500–1 700 ₽</li>
+                  <li>• Френч со снятием — 2 000 ₽</li>
+                  <li>• Полный педикюр с покрытием — 2 500 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Маникюр с покрытием гель-лак (со снятием)">Записаться на маникюр</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Стрижки и уход</h3>
+                <div class="t-quote plan-price">от 750 ₽</div>
+                <p class="plan-desc">Женские и мужские стрижки, кератиновое выпрямление, холодный ботокс и укладки.</p>
+                <ul class="plan-features">
+                  <li>• Женская стрижка — 900–1 200 ₽</li>
+                  <li>• Кератин / Ботокс — 3 500–7 000 ₽</li>
+                  <li>• Мужская стрижка — 750 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Стрижка женская">Записаться на стрижку</button>
+            </article>
+          </div>
+
+          <!-- Complete Interactive Ruled Price Catalog -->
+          <div class="price-catalog" id="priceCatalog">
+            <div class="catalog-row" data-category="hair" data-service="Стрижка женская" data-price="900–1 200 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Стрижка женская (короткая / средняя / длинная)</div>
+                <div class="catalog-meta">1 ч · 900 ₽ / 1 050 ₽ / 1 200 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 900 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="hair" data-service="Стрижка мужская" data-price="750 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Стрижка мужская</div>
+                <div class="catalog-meta">40 мин · под 2 насадки — 500–600 ₽ · оформление бороды — 350 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">750 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="hair" data-service="Стрижка горячими ножницами" data-price="1 500–1 600 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Стрижка горячими ножницами</div>
+                <div class="catalog-meta">1 ч · запечатывание секущихся концов</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">1 500 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="hair" data-service="Окрашивание в один тон" data-price="2 200–4 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Окрашивание в один тон</div>
+                <div class="catalog-meta">2 ч · короткие 2 200 ₽ · средние 3 500 ₽ · длинные 4 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 2 200 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="hair" data-service="Окрашивание корней" data-price="1 300–1 900 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Окрашивание корней</div>
+                <div class="catalog-meta">Короткие 1 300 ₽ · средние 1 700 ₽ · длинные 1 900 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 300 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="hair" data-service="Сложное окрашивание (балаяж / мелирование)" data-price="4 000–8 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Сложное окрашивание — мелирование, балаяж, омбре</div>
+                <div class="catalog-meta">Короткие 4 000 ₽ · средние 6 500 ₽ · длинные 8 000 ₽ · акция с Эплекс от 4 500 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 4 000 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="hair" data-service="Окрашивание AirTouch" data-price="8 000–12 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Окрашивание AirTouch</div>
+                <div class="catalog-meta">Средние 8 000 ₽ · длинные 12 000 ₽ · акция у колориста Кристины 8 000–10 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 8 000 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="care" data-service="Кератиновое выпрямление / Ботокс" data-price="3 500–7 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Кератиновое выпрямление / Ботокс волос</div>
+                <div class="catalog-meta">30 см — 3 500 ₽ · 50 см — 5 000 ₽ · 70 см — 7 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 3 500 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="care" data-service="Холодный ботокс и СПА для волос" data-price="от 600 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Холодный ботокс / СПА-процедура / пилинг кожи головы</div>
+                <div class="catalog-meta">СПА для волос 600–1 100 ₽ · витаминный пилинг от 1 000 ₽ · холодный ботокс от 4 500 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 600 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="nails" data-service="Маникюр комбинированный / мужской" data-price="750 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Маникюр гигиенический комбинированный / мужской</div>
+                <div class="catalog-meta">1 ч · чистая обработка кутикулы и формы</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">750 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="nails" data-service="Маникюр с покрытием гель-лак (со снятием)" data-price="1 500–2 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Маникюр с покрытием гель-лак</div>
+                <div class="catalog-meta">Без снятия 1 500 ₽ · со снятием 1 700 ₽ · френч со снятием 2 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 500 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="nails" data-service="Педикюр гигиенический / полный с покрытием" data-price="1 800–2 500 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Педикюр гигиенический / полный с покрытием</div>
+                <div class="catalog-meta">Гигиенический 1 800 ₽ · полный с обработкой пяток + покрытие + снятие (2 ч) — 2 500 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 800 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="makeup" data-service="Оформление и окрашивание бровей" data-price="600 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Оформление и окрашивание бровей краской</div>
+                <div class="catalog-meta">30 мин · подбор естественной формы и оттенка</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">600 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="makeup" data-service="Локоны и праздничная укладка" data-price="850–1 750 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Локоны, праздничная укладка</div>
+                <div class="catalog-meta">Короткие 850 ₽ · средние 1 200 ₽ · длинные 1 750 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 850 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="makeup" data-service="Макияж / визаж" data-price="1 700–3 500 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Макияж / визаж и свадебный образ</div>
+                <div class="catalog-meta">Вечерний 1 700 ₽ · с пучками ресниц 2 000 ₽ · свадебный 3 500 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 700 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="makeup" data-service="Перманентный макияж глаз (стрелка)" data-price="7 500 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Перманентный макияж глаз (стрелка)</div>
+                <div class="catalog-meta">2 ч · стойкая проработка линии роста ресниц</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">7 500 ₽</span>
+                <span class="catalog-cta">Записаться →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Dark Quantified Assurance Strip (#171721) -->
+    <section class="section-dark" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Более десяти лет доверия на Киселёвке</h2>
+        </div>
+
+        <div class="proof-strip">
+          <div class="proof-cell reveal">
+            <div class="t-stat">5.0</div>
+            <div class="proof-label">рейтинг на Яндекс Картах</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">151</div>
+            <div class="proof-label">реальный отзыв клиентов</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">10+</div>
+            <div class="proof-label">лет работы с 2015 года</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">101</div>
+            <div class="proof-label">услуга в онлайн-записи</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: FAQ Objection Handling (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="faq" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Частые вопросы перед записью</h2>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="true">
+              <span>Как записаться онлайн без звонка?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Нажмите любую кнопку «Записаться» на сайте и перейдите в наш профиль DIKIDI — там открыто живое расписание всех мастеров 24/7. Также можно написать в группу ВКонтакте или позвонить по номеру +7 (904) 362-02-25.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Можно ли проконсультироваться перед сложным окрашиванием?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Да — пришлите фото ваших волос и желаемый оттенок в сообщения группы ВКонтакте. Колорист оценит базу, подскажет технику (AirTouch, балаяж или выход из чёрного) и назовёт точную стоимость до визита.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Какой график работы у салона?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Мы находимся по адресу г. Смоленск, ул. Петра Алексеева, д. 22/72 (1 этаж). Работаем с понедельника по субботу с 10:00 до 20:00, в воскресенье с 10:00 до 18:00.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Можно ли совместить несколько услуг в один день?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Конечно — многие клиентки совмещают окрашивание или стрижку с маникюром, оформлением бровей или праздничным макияжем. Укажите это при записи, и мы состыкуем мастеров по времени.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Closing Invitation & Two Dark Choice Cards (#171721) -->
+    <section class="closing-section" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Выберите свободное окошко за одну минуту</h2>
+          <div class="closing-actions">
+            <a href="https://dikidi.ru/1891700" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Записаться в DIKIDI</a>
+            <a href="https://vk.ru/beauty_buro_sm" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark">Написать ВКонтакте →</a>
+          </div>
+        </div>
+
+        <div class="closing-cards">
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Онлайн-запись на любую услугу</h3>
+              <p class="t-body">Все 101 услуга салона, актуальные цены и свободные слоты мастеров Юлии, Кристины и Ольги в одном окне DIKIDI.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking>Выбрать услугу и мастера →</button>
+            </div>
+          </article>
+
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Консультация по окрашиванию</h3>
+              <p class="t-body">Пришлите фото волос в сообщения группы ВК — подберём технику AirTouch, балаяж или уход и рассчитаем точную цену.</p>
+            </div>
+            <div>
+              <a href="https://vk.ru/beauty_buro_sm" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark">Отправить фото в ВК →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Continuous Dark 4-Column Directory Footer -->
+  <footer class="site-footer" data-nav-theme="dark">
+    <div class="narrative">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-col-title">Волосы</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="hair">Сложное окрашивание</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="hair">Окрашивание AirTouch</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="hair">Женские и мужские стрижки</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="care">Кератин и ботокс</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Ногти и образ</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="nails">Маникюр с гель-лаком</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="nails">Полный педикюр</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="makeup">Оформление бровей</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="makeup">Визаж и локоны</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Салон</div>
+          <ul class="footer-list">
+            <li><a href="#services" class="footer-link">Направления</a></li>
+            <li><a href="#works" class="footer-link">Работы мастеров</a></li>
+            <li><a href="#faq" class="footer-link">Частые вопросы</a></li>
+            <li><a href="https://dikidi.ru/1891700" target="_blank" rel="noopener noreferrer" class="footer-link">Профиль в DIKIDI</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Контакты</div>
+          <ul class="footer-list">
+            <li><a href="tel:+79043620225" class="footer-link">+7 (904) 362-02-25</a></li>
+            <li><a href="https://vk.ru/beauty_buro_sm" target="_blank" rel="noopener noreferrer" class="footer-link">Группа ВКонтакте</a></li>
+            <li><a href="https://vk.ru/lisajulya" target="_blank" rel="noopener noreferrer" class="footer-link">Руководитель Юлия</a></li>
+            <li><a href="https://yandex.ru/maps/?text=Смоленск,+ул.+Петра+Алексеева,+22/72" target="_blank" rel="noopener noreferrer" class="footer-link">Открыть на карте</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclosure">
+        <div>© Калипсо Бьюти Бюро, 2026</div>
+        <div>
+          Салон красоты «Калипсо Бьюти Бюро» (Смоленск). Адрес: ул. Петра Алексеева, д. 22/72, 1 этаж. График работы: Пн–Сб 10:00–20:00, Вс 10:00–18:00. Актуальные цены и расписание мастеров синхронизированы с профилем салона на DIKIDI.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="modal-sub">Калипсо Бьюти Бюро · ул. Петра Алексеева, 22/72</div>
+          <h2 class="t-heading" id="bookingModalTitle">Онлайн-запись</h2>
+        </div>
+        <button type="button" class="modal-close" id="bookingModalClose" aria-label="Закрыть окно">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <label for="bookingService" class="field-label">Услуга</label>
+          <select id="bookingService" class="field-control">
+            <option value="Сложное окрашивание (балаяж / мелирование)" data-price="от 4 000 ₽">Сложное окрашивание (балаяж / мелирование) — от 4 000 ₽</option>
+            <option value="Окрашивание AirTouch" data-price="от 8 000 ₽">Окрашивание AirTouch — от 8 000 ₽</option>
+            <option value="Окрашивание в один тон" data-price="от 2 200 ₽">Окрашивание в один тон — от 2 200 ₽</option>
+            <option value="Окрашивание корней" data-price="от 1 300 ₽">Окрашивание корней — от 1 300 ₽</option>
+            <option value="Стрижка женская" data-price="900–1 200 ₽">Стрижка женская — 900–1 200 ₽</option>
+            <option value="Стрижка мужская" data-price="750 ₽">Стрижка мужская — 750 ₽</option>
+            <option value="Стрижка горячими ножницами" data-price="1 500–1 600 ₽">Стрижка горячими ножницами — 1 500–1 600 ₽</option>
+            <option value="Кератиновое выпрямление / Ботокс" data-price="3 500–7 000 ₽">Кератиновое выпрямление / Ботокс — 3 500–7 000 ₽</option>
+            <option value="Холодный ботокс и СПА для волос" data-price="от 600 ₽">Холодный ботокс и СПА для волос — от 600 ₽</option>
+            <option value="Маникюр с покрытием гель-лак (со снятием)" data-price="1 500–2 000 ₽">Маникюр с покрытием гель-лак — 1 500–2 000 ₽</option>
+            <option value="Маникюр комбинированный / мужской" data-price="750 ₽">Маникюр комбинированный / мужской — 750 ₽</option>
+            <option value="Педикюр гигиенический / полный с покрытием" data-price="1 800–2 500 ₽">Педикюр гигиенический / полный — 1 800–2 500 ₽</option>
+            <option value="Оформление и окрашивание бровей" data-price="600 ₽">Оформление и окрашивание бровей — 600 ₽</option>
+            <option value="Локоны и праздничная укладка" data-price="850–1 750 ₽">Локоны и праздничная укладка — 850–1 750 ₽</option>
+            <option value="Макияж / визаж" data-price="1 700–3 500 ₽">Макияж / визаж — 1 700–3 500 ₽</option>
+            <option value="Перманентный макияж глаз (стрелка)" data-price="7 500 ₽">Перманентный макияж глаз (стрелка) — 7 500 ₽</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="field-label">Мастер</span>
+          <div class="format-pills" role="radiogroup" aria-label="Выбор мастера">
+            <button type="button" class="format-pill is-active" data-format-opt="Любой мастер">Любой</button>
+            <button type="button" class="format-pill" data-format-opt="Юлия Лисовская">Юлия Л.</button>
+            <button type="button" class="format-pill" data-format-opt="Кристина">Кристина</button>
+            <button type="button" class="format-pill" data-format-opt="Юлия Захаренкова">Юлия З.</button>
+            <button type="button" class="format-pill" data-format-opt="Ольга Щеглова">Ольга</button>
+          </div>
+        </div>
+
+        <div class="modal-summary" id="modalSummary">
+          <strong id="summaryTitle">Сложное окрашивание (балаяж / мелирование)</strong>
+          <span id="summaryDetails">Любой мастер · от 4 000 ₽ · Пн–Сб 10:00–20:00</span>
+        </div>
+
+        <div class="modal-actions">
+          <a href="https://dikidi.ru/1891700" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">
+            Выбрать время в DIKIDI
+          </a>
+          <a href="https://vk.ru/beauty_buro_sm" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark btn--full">
+            Написать в группу ВКонтакте
+          </a>
+          <a href="tel:+79043620225" class="btn btn--secondary-dark btn--full">
+            Позвонить +7 (904) 362-02-25
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
